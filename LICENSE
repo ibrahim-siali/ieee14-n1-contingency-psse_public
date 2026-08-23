@@ -1,0 +1,54 @@
+IEEE 14 Bus N-1 Contingency Study
+Copyright (c) 2026 Ibrahim Brahim Si Ali. All rights reserved except as
+granted below.
+
+LICENCE
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International Licence
+(CC BY-NC-ND 4.0).
+
+To view a copy of this licence, visit:
+
+    https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042,
+USA. The full legal code is at:
+
+    https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+In short, you are free to share this work, meaning copy and redistribute it
+in any medium or format, provided that you:
+
+  Attribution      credit the author, link to the licence, and indicate if
+                   any changes were made;
+  NonCommercial    do not use the material for commercial purposes;
+  NoDerivatives    do not distribute modified material. If you remix,
+                   transform or build upon the work, you may not distribute
+                   the result.
+
+Quotation and citation for scholarship, review and criticism are unaffected
+by this licence and remain governed by fair dealing and fair use.
+
+WHAT THIS LICENCE COVERS
+
+The transcription of the network into PSS/E format, the synthesised branch
+ratings, the contingency definitions, the contingency results and the
+written analysis.
+
+WHAT IT DOES NOT COVER
+
+The IEEE 14 bus test system itself. The network is the 1962 AEP system
+extract published in the IEEE Common Data Format, which has been in open
+circulation in the power systems literature for decades and is not claimed
+here. Only the transcription and everything derived from it are covered
+above.
+
+The branch ratings are invented, because the published data carries none.
+They are a modelling choice of this study and belong to nobody else, but
+they are also not a property of the IEEE 14 bus system and must not be
+quoted as one.
+
+Siemens PSS/E is a trademark of Siemens Industry, Inc. The .sav, .dfx and
+.acc files are in Siemens' formats and are readable only with their
+software. No Siemens software is distributed here.
